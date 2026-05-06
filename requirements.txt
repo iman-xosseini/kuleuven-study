@@ -1,0 +1,25 @@
+# Core Data Processing and Numerical Computing
+numpy
+pandas
+
+# Visualization
+matplotlib
+
+# Machine Learning - Core
+scikit-learn
+
+# Deep Learning
+torch
+
+# Tree-based Ensemble Models
+lightgbm
+xgboost
+catboost
+
+# Time Series and ROCKET Transformers
+scikit-time
+
+# Jupyter/IPython
+ipython
+jupyter
+
